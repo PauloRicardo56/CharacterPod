@@ -28,13 +28,13 @@ TODO: Add long description of the pod here.
   s.source           = { :git => 'https://github.com/Paulo Vieira/CharacterPod.git', :tag => s.version.to_s }
   # s.social_media_url = 'https://twitter.com/<TWITTER_USERNAME>'
 
-  s.ios.deployment_target = '10.0'
+  s.ios.deployment_target = '18.0'
 
   s.source_files = 'CharacterPod/Classes/**/*'
   
-  # s.resource_bundles = {
-  #   'CharacterPod' => ['CharacterPod/Assets/*.png']
-  # }
+   s.resource_bundles = {
+     'CharacterPod' => ['CharacterPod/Assets/*.png']
+   }
 
   # s.public_header_files = 'Pod/Classes/**/*.h'
   # s.frameworks = 'UIKit', 'MapKit'

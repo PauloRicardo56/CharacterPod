@@ -1,0 +1,16 @@
+PODS:
+  - CharacterPod (0.1.0)
+
+DEPENDENCIES:
+  - CharacterPod (from `../`)
+
+EXTERNAL SOURCES:
+  CharacterPod:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  CharacterPod: 40f7265ca2e60b825f8db290b3cf3d762d33cffc
+
+PODFILE CHECKSUM: be8092e2b70cbda79a88d783bffbff30839839e9
+
+COCOAPODS: 1.16.2
